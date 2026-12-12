@@ -5,6 +5,9 @@ Official repository for **CEPA** (NeurIPS 2026).
 Jungwon Choi, Juho Lee  
 Kim Jaechul Graduate School of AI, KAIST
 
+[![arXiv](https://img.shields.io/badge/arXiv-2612.07894-b31b1b.svg)](https://arxiv.org/abs/2612.07894)
+[![Project Page](https://img.shields.io/badge/Project-Page-004191.svg)](https://jungwon-choi.github.io/cepa)
+
 ## Overview
 
 CEPA predicts the representations of missing modalities for downstream prediction while mitigating representation collapse. It combines three components:
